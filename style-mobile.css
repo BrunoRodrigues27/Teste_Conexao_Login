@@ -1,0 +1,18 @@
+@charset "UTF-8";
+
+@media screen and (max-width: 380px) {
+    html, body {
+        background: none;
+        background-color: #205777;
+        transition: 1.2s;
+    }
+    footer p {
+        font-size: 12px;
+    }
+
+    main {
+        background-color: #5ea7d136;
+        width: 360px;
+        transition: 1.2s;
+    }
+}
