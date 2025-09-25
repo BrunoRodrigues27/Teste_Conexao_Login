@@ -1,6 +1,6 @@
 @charset "UTF-8";
 
-@media screen and (max-width: 380px) {
+@media screen and (max-width: 600px) {
     html, body {
         background: none;
         background-color: #205777;
@@ -15,4 +15,5 @@
         width: 360px;
         transition: 1.2s;
     }
+
 }
